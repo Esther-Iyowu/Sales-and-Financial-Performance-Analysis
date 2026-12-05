@@ -1,6 +1,8 @@
 
 # Sales and Financial Performance Analysis Using Power BI
 
+An end-to-end Power BI analysis of sales, profitability, product performance, regional trends, and salesperson territory performance against targets.
+
 ## Table of Contents
 
 1. [Project Overview](#1-project-overview)
