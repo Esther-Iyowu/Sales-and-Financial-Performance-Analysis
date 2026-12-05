@@ -121,7 +121,7 @@ Additional calculated date columns were created for Year, Quarter, Month, and Mo
 
 ### Data Model
 
-![Power BI Data Model](images/data-model.png)
+![Power BI Data Model](Data%20modelling.png).
 
 ## 8. DAX Measures and Calculations
 
